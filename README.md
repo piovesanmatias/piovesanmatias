@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hola, soy Matías Garcia Piovesan
 
-<!--
-**piovesanmatias/piovesanmatias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[cite_start]Desarrollador **Full Stack** enfocado en crear soluciones prácticas y escalables[cite: 3]. [cite_start]Actualmente soy estudiante de **Ingeniería en Sistemas de Información** en la UTN FRT[cite: 24, 32].
 
-Here are some ideas to get you started:
+[cite_start]Me apasiona la intersección entre el desarrollo web y la **Inteligencia Artificial**, buscando siempre automatizar procesos y mejorar la experiencia del usuario[cite: 4].
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyectos Actuales
+* **Trivo (ex-Klubo):** Co-founder & Lead Developer. Trabajo en una plataforma integral con **Next.js**, **Mapbox** y pagos con **Mercado Pago**.
+* **Chatbot AI (Conforam):** Desarrollo de un sistema de mensajería con **Arquitectura Hexagonal**, integrando **Hugging Face** y la **API de Meta**.
+
+### 🛠️ Tecnologías y Herramientas
+* **Frontend:** React, Next.js, Tailwind CSS, TypeScript.
+* **Backend & DB:** Python (FastAPI), MongoDB.
+* **IA & DevOps:** Integración de LLMs (Hugging Face, Claude), Docker, Vercel.
+* [cite_start]**Diseño:** Figma (UX/UI Design Systems)[cite: 12, 27].
+
+### 📚 Aprendizaje y Evolución
+* 🌱 Actualmente profundizando en **Arquitectura de Software** y microservicios con **Python**.
+* [cite_start]⚡ Me enfoco en resolver problemas reales mediante el uso estratégico de IA y automatizaciones[cite: 4, 16].
+
+---
+
+### 📫 Contacto
+* **LinkedIn:** [Tu Link de LinkedIn aquí]
+* [cite_start]**Email:** piovesanmatias@gmail.com [cite: 2]
+* [cite_start]**Ubicación:** San Miguel de Tucumán, Argentina [cite: 2]
+
+---
